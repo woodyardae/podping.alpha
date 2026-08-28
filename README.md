@@ -1,3 +1,10 @@
+# DEPRECATED
+
+> [!WARNING]
+> ### ⚠️ REPOSITORY CONSOLIDATED & DEPRECATED
+> This repository has been consolidated into the unified [**`the-loft`**](https://github.com/woodyardae/the-loft) reference monorepo under `upstream/podping-alpha`.
+> All active development, issues, and PRs now occur in **`the-loft`**. This standalone repository is archived and read-only.
+
 # Podping.alpha
 
 ( **This documentation is incomplete** )
